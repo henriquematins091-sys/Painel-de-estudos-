@@ -1,0 +1,23 @@
+PAINEL DE ESTUDOS – CONCURSOS
+
+O que está incluído:
+- Cadastro de matéria, assunto, data e banca.
+- Revisões automáticas em 1, 7, 15 e 30 dias.
+- Lista de revisões atrasadas, de hoje e futuras.
+- Marcação de revisão concluída.
+- Registro de acertos e total de questões por assunto.
+- Estatísticas e backup em JSON.
+- Layout adaptado para celular.
+
+COMO USAR NO ANDROID
+Este pacote é uma PWA (aplicativo web instalável), não um APK nativo.
+Para instalar como aplicativo:
+1. Publique os arquivos desta pasta em uma hospedagem HTTPS (por exemplo, GitHub Pages).
+2. Abra o endereço publicado no Chrome do Android.
+3. Toque no menu ⋮ e escolha “Instalar app” ou “Adicionar à tela inicial”.
+4. Abra pelo ícone criado.
+
+IMPORTANTE
+- Os dados ficam armazenados no navegador/aparelho. Não limpe os dados do navegador sem antes exportar um backup.
+- Para sincronizar entre aparelhos ou receber notificações push, será necessário adicionar backend/conta e configuração extra.
+- O service worker permite cache/offline depois da primeira abertura em HTTPS.
